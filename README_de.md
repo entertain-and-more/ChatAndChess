@@ -1,8 +1,6 @@
 # ChatAndChess (Deutsch)
 
 [![ChatAndChess tests](https://github.com/entertain-and-more/ChatAndChess/actions/workflows/tests.yml/badge.svg)](https://github.com/entertain-and-more/ChatAndChess/actions/workflows/tests.yml)
-[![Tests: 70 passed](https://img.shields.io/badge/tests-70%20passed-brightgreen.svg)](tests/)
-[![Geprüft: 2026-11-13](https://img.shields.io/badge/Geprüft-2026--11--13-brightgreen.svg)](#)
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![LLM Ready](https://img.shields.io/badge/LLM-Ready-success.svg)](llms.txt)
@@ -37,7 +35,7 @@ Terminal-Schach in Python für lokale Partien, Minimax-Bot, Claude API und Claud
 3. [Worker-IPC-Protokoll & Ablauf](#worker-ipc-protokoll--ablauf)
 4. [Funktionen](#funktionen)
 5. [Ziel-Personas & Anwendungsfälle](#ziel-personas--anwendungsfälle)
-6. [Vergleichsmatrix](#vergleichsmatrix)
+6. [Eigenschaften im Überblick](#eigenschaften-im-überblick)
 7. [Voraussetzungen](#voraussetzungen)
 8. [Schnellstart](#schnellstart)
 9. [Spielweise](#spielweise)
@@ -162,17 +160,18 @@ sequenceDiagram
 
 ---
 
-## Vergleichsmatrix
+<a id="vergleichsmatrix"></a>
+## Eigenschaften im Überblick
 
-| Kriterium | ChatAndChess | Schwergewichtige GUI-Programme (PyChess, SCID) | Reine python-chess Bibliothek | Ad-hoc Terminal-Skripte |
-|---|---|---|---|---|
-| **Abhängigkeiten** | **0 zwingend** (nur Standard-Lib) | Schwer (Qt, GTK, C-Bindings) | Erfordert `pip install python-chess` | Variiert, oft ungepflegt |
-| **Terminal / CLI-Fokus** | Ja (saubere ANSI/Unicode-Ausgabe) | Nein (benötigt Desktop-Umgebung) | Nein (nur Bibliothek, keine UI) | Teilweise |
-| **Agent-Worker IPC** | Ja (`chess_comm/` JSON-Protokoll) | Nein | Nein | Nein |
-| **Integrierter Minimax-Bot** | Ja (Suchtiefe 1–5 wählbar) | Externe UCI-Engine erforderlich | Keine Engine enthalten | Oft simpel oder fehlerhaft |
-| **Taktik-Analyzer** | Ja (`chess_analyze.py`) | Ja (über UCI) | Code erforderlich | Nein |
-| **Zweisprachige Doku** | Ja (vollständige DE/EN-Parität) | Nur Englisch | Nur Englisch | Meist einsprachig |
-| **Offline & Zero Egress** | Ja (100% lokal) | Meist offline | Offline | Variiert |
+| Kriterium | ChatAndChess |
+|---|---|
+| **Abhängigkeiten** | **0 zwingend** (nur Standard-Lib) |
+| **Terminal / CLI-Fokus** | Ja (saubere ANSI/Unicode-Ausgabe) |
+| **Agent-Worker IPC** | Ja (`chess_comm/` JSON-Protokoll) |
+| **Integrierter Minimax-Bot** | Ja (Suchtiefe 1–5 wählbar) |
+| **Taktik-Analyzer** | Ja (`chess_analyze.py`) |
+| **Zweisprachige Doku** | Ja (vollständige DE/EN-Parität) |
+| **Offline & Zero Egress** | Ja (100% lokal) |
 
 ---
 

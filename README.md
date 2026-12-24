@@ -1,8 +1,6 @@
 # ChatAndChess
 
 [![ChatAndChess tests](https://github.com/entertain-and-more/ChatAndChess/actions/workflows/tests.yml/badge.svg)](https://github.com/entertain-and-more/ChatAndChess/actions/workflows/tests.yml)
-[![Tests: 70 passed](https://img.shields.io/badge/tests-70%20passed-brightgreen.svg)](tests/)
-[![Verified: 2026-11-13](https://img.shields.io/badge/Verified-2026--11--13-brightgreen.svg)](#)
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![LLM Ready](https://img.shields.io/badge/LLM-Ready-success.svg)](llms.txt)
@@ -38,7 +36,7 @@ Terminal-Schach für lokale Partien, Minimax-Bot, Claude API und Claude-Code-Int
 3. [Worker IPC Protocol Sequence](#worker-ipc-protocol-sequence)
 4. [Features](#features)
 5. [Target Personas & Use Cases](#target-personas--use-cases)
-6. [Comparison Matrix](#comparison-matrix)
+6. [At a glance](#at-a-glance)
 7. [Requirements](#requirements)
 8. [Quick Start](#quick-start)
 9. [How to Play](#how-to-play)
@@ -163,17 +161,18 @@ sequenceDiagram
 
 ---
 
-## Comparison Matrix
+<a id="comparison-matrix"></a>
+## At a glance
 
-| Dimension | ChatAndChess | Heavyweight GUI Chess (PyChess, SCID) | Raw python-chess Library | Ad-hoc Terminal Scripts |
-|---|---|---|---|---|
-| **Dependency Footprint** | **0 required** (stdlib only) | Heavy (Qt, GTK, C-bindings) | Requires `pip install python-chess` | Varies, often unmaintained |
-| **Terminal / CLI First** | Yes (clean ANSI / Unicode) | No (requires desktop window server) | No (library only, no interactive UI) | Partial |
-| **Agent Worker IPC** | Yes (`chess_comm/` JSON protocol) | No | No | No |
-| **Integrated Minimax Bot** | Yes (configurable depth 1–5) | External UCI engine required | Engine not bundled | Often basic or buggy |
-| **Tactics Evaluator** | Yes (`chess_analyze.py`) | Yes (via UCI) | Code required | No |
-| **Bilingual Documentation** | Yes (EN & DE parity) | English only | English only | Single language |
-| **Offline & Zero Egress** | Yes (100% local-first) | Mostly offline | Offline | Varies |
+| Dimension | ChatAndChess |
+|---|---|
+| **Dependency Footprint** | **0 required** (stdlib only) |
+| **Terminal / CLI First** | Yes (clean ANSI / Unicode) |
+| **Agent Worker IPC** | Yes (`chess_comm/` JSON protocol) |
+| **Integrated Minimax Bot** | Yes (configurable depth 1–5) |
+| **Tactics Evaluator** | Yes (`chess_analyze.py`) |
+| **Bilingual Documentation** | Yes (EN & DE parity) |
+| **Offline & Zero Egress** | Yes (100% local-first) |
 
 ---
 
