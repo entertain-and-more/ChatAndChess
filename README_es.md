@@ -1,8 +1,6 @@
 # ChatAndChess (Español)
 
 [![ChatAndChess tests](https://github.com/entertain-and-more/ChatAndChess/actions/workflows/tests.yml/badge.svg)](https://github.com/entertain-and-more/ChatAndChess/actions/workflows/tests.yml)
-[![Tests: 70 passed](https://img.shields.io/badge/tests-70%20passed-brightgreen.svg)](tests/)
-[![Verified: 2026-11-13](https://img.shields.io/badge/Verified-2026--11--13-brightgreen.svg)](#)
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![LLM Ready](https://img.shields.io/badge/LLM-Ready-success.svg)](llms.txt)
@@ -36,7 +34,7 @@ Terminal chess for local games, built-in Minimax bot, Claude API, and Claude Cod
 3. [Secuencia del Protocolo IPC del Worker](#secuencia-del-protocolo-ipc-del-worker)
 4. [Características](#características)
 5. [Personas Objetivo y Casos de Uso](#personas-objetivo-y-casos-de-uso)
-6. [Matriz Comparativa](#matriz-comparativa)
+6. [Características de un vistazo](#características-de-un-vistazo)
 7. [Requisitos](#requisitos)
 8. [Inicio Rápido](#inicio-rápido)
 9. [Cómo Jugar](#cómo-jugar)
@@ -163,17 +161,18 @@ sequenceDiagram
 
 ---
 
-## Matriz Comparativa
+<a id="matriz-comparativa"></a>
+## Características de un vistazo
 
-| Dimensión | ChatAndChess | Software GUI Pesado (PyChess, SCID) | Biblioteca python-chess pura | Scripts improvisados de terminal |
-|---|---|---|---|---|
-| **Dependencias** | **0 obligatorias** (solo biblioteca estándar) | Pesadas (Qt, GTK, C-bindings) | Requiere `pip install python-chess` | Variable, a menudo sin mantenimiento |
-| **Terminal / CLI First** | Sí (ANSI / Unicode limpio) | No (requiere servidor gráfico de ventanas) | No (solo biblioteca, sin UI interactiva) | Parcial |
-| **Worker IPC para Agentes** | Sí (protocolo JSON en `chess_comm/`) | No | No | No |
-| **Bot Minimax Integrado** | Sí (profundidad configurable 1–5) | Requiere motor externo UCI | Motor no incluido | A menudo básico o con errores |
-| **Evaluador Táctico** | Sí (`chess_analyze.py`) | Sí (mediante UCI) | Requiere código adicional | No |
-| **Documentación Multilingüe** | Sí (paridad EN, DE y ES) | Solo en inglés | Solo en inglés | Un solo idioma |
-| **Sin Conexión y Zero Egress** | Sí (100% Local-First) | Mayormente sin conexión | Sin conexión | Variable |
+| Dimensión | ChatAndChess |
+|---|---|
+| **Dependencias** | **0 obligatorias** (solo biblioteca estándar) |
+| **Terminal / CLI First** | Sí (ANSI / Unicode limpio) |
+| **Worker IPC para Agentes** | Sí (protocolo JSON en `chess_comm/`) |
+| **Bot Minimax Integrado** | Sí (profundidad configurable 1–5) |
+| **Evaluador Táctico** | Sí (`chess_analyze.py`) |
+| **Documentación Multilingüe** | Sí (paridad EN, DE y ES) |
+| **Sin Conexión y Zero Egress** | Sí (100% Local-First) |
 
 ---
 

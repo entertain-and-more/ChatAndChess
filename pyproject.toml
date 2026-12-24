@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_LICENSES.md"]
 authors = [
-    { name = "entertain-and-more", email = "info@entertain-and-more.org" }
+    { name = "entertain-and-more", email = "kontakt@lukas-geiger-ai.de" }
 ]
 keywords = [
     "chess",
